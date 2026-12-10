@@ -1,28 +1,46 @@
-# Hello there! 👋
+# Hey, I'm Jovan 👋
 
-I'm Jovan, a passionate computer science student with a love for technology and a keen interest in backend development.
+CS student from Belgrade who likes building things, breaking them a little, and then fixing them properly.
 
-## About Me
+I'm into backend, infrastructure and security. I'm happiest when the server is up and the logs are boring.
 
-- 🔭 I'm currently studying computer science, exploring the fascinating world of programming and software development.
-- 🌱 In addition to my formal education, I've completed courses like CS50 and freeCodeCamp, enhancing my skills and knowledge in computer science.
-- 💡 Although my real-world experience is limited, I'm eager and determined to learn, grow, and contribute to the tech community.
-- ⚙️ My focus is on backend development, and I'm continually expanding my understanding of this domain.
-- 🔐 I am deeply passionate about cybersecurity, knowledgeable in best practices, identifying potential security vulnerabilities, and implementing effective preventive measures.
-- 🖥️ I enjoy self-hosting various applications, giving me practical experience with Linux and networking.
+## What I'm up to
 
-## Interests and Hobbies
+- 🎓 4th year at Singidunum University, graduating in 2027
+- 🤖 Building with LLMs and AI tools, and seeing how far they can go in real projects
+- 🔐 Into cybersecurity, from web apps to servers and systems
+- 🏠 Self-hosting way too many things on my own machines
 
-In my free time, you'll often find me immersing myself in the vast world of technology:
+## Stuff I've built
 
-- 📺 Watching YouTube videos and tutorials to stay updated with the latest tech and cybersecurity trends and advancements.
-- 🛠️ Experimenting with self-hosting and IoT devices
+**[DNSSECretary](https://github.com/tomovicj/dnssecretary)** 🔧
+Built with a team of 5 at the DNS SEC(urity) Hackathon. A web app that detects 30 types of DNSSEC misconfigurations, explains them in plain language and generates a fix. Each fix is tested in an isolated sandbox first, so nothing explodes.
+Built with Java, React, TypeScript and Docker.
 
-## Get in Touch
+**[PitchCheck](https://github.com/tomovicj/pitchcheck)** 🎤
+A self-hosted AI that scores your pitch: how you deliver it, how good your slides are, and whether the two actually match. You get detailed feedback, based on a rubric inspired by Y Combinator's pitch advice. Built with a team of 4 and it took **3rd place** at the GDG Belgrade DevFest hackathon. Everything runs locally, so your pitch stays private.
+Built with Next.js, FastAPI and Gemma 4.
 
-I'm always excited to connect with fellow tech enthusiasts, so feel free to reach out:
+## Where I've been
 
-- 📧 Reach out to me via email at contact@jovantomovic.com.
+- Interned at the "Vinča" Institute of Nuclear Sciences, where I set up switches and routers and deployed SSO for the national research network
+- Attended DataArt's Students' Practice, where I learned about AI agents and "software factories"
+- Took 5th place at the HUB 201 cyber camp
+- Spent 10 days at the Web3 camp in Petnica
+- Volunteered at DSC Europe and ETRAN conferences
 
+## Outside of code
 
-Let's code and innovate together! 👨‍💻
+I run Arch Linux (yes, I'll tell you about it), hit the gym, and make custom Catan pieces with my friends because the official expansions cost way too much.
+
+## Tools I use
+
+`TypeScript` `Python` `Java` `React` `Node.js` `FastAPI` `Spring Boot` `Docker` `Linux` `GitHub Actions` `Cloudflare`
+
+## Say hi
+
+🌐 [jovantomovic.com](https://jovantomovic.com)
+
+📧 contact@jovantomovic.com
+
+Always up for a good project, a hackathon, or a long chat about self-hosting.
